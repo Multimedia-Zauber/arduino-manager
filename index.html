@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="de" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="description" content="Arduino Manager – Offline-Verwaltung für Elektronik, Lagerboxen und Projektmaterial.">
+<title>Arduino Manager</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="core.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Zum Inhalt</a>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="mark" aria-hidden="true">A·</div><div><strong>Arduino Manager</strong><small>Multimedia Zauber</small></div></div>
+    <nav id="navigation" aria-label="Navigation"></nav>
+    <div class="sidebar-bottom"><span class="local-dot"></span><span data-i18n="local">Lokal & offline</span><span>v1.0.0</span></div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <header class="topbar"><span id="breadcrumb"></span><div class="settings"><label for="lang" class="sr-only">Sprache / Language</label><select id="lang"><option value="de">DE</option><option value="en">EN</option></select><button id="theme" type="button"></button></div></header>
+    <div class="workspace">
+      <div id="warning" role="alert" hidden></div>
+      <div class="hero"><div><h1 id="heading"></h1><p id="description"></p></div><div id="primary-action"></div></div>
+      <section id="view"></section>
+      <footer><span data-i18n="privacy">Deine Bestandsdaten bleiben auf diesem Gerät.</span><a href="https://github.com/Multimedia-Zauber/arduino-manager" target="_blank" rel="noopener noreferrer">GitHub ↗</a></footer>
+    </div>
+  </main>
+</div>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<input type="file" id="import-json" accept=".json,application/json" hidden>
+<input type="file" id="import-csv" accept=".csv,text/csv" hidden>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="print-area" hidden></div>
+<noscript>JavaScript muss aktiviert sein. / JavaScript is required.</noscript>
+</body>
+</html>

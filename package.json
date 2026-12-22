@@ -1,0 +1,8 @@
+{
+  "name": "arduino-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline electronic components inventory and project BOM manager",
+  "engines":{"node":">=20"},
+  "scripts":{"check":"node --check core.js && node --check app.js","test":"node --test tests/core.test.js"}
+}
